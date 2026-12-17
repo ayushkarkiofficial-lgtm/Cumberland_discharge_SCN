@@ -1,0 +1,53 @@
+S.N.,Cover Type,Average impervious(%),A,B,C,D
+0,User Defined,,,,,
+1,"Lawns, open spaces, parks, golf courses, cemeteries, etc. 
+Good condition; grass cover on 75% or more of the area",,39,61,74,80
+2,"Lawns, open spaces, parks, golf courses, cemeteries, etc. 
+Fair condition; grass cover on 50% to 75% of the area",,49,69,79,84
+3,"Lawns, open spaces, parks, golf courses, cemeteries, etc. 
+Poor condition; grass cover on 50% or less of the area ",,68,79,86,89
+4,"Paved parking lots, roofs, driveways, etc. (excl. right-of- way)",,98,98,98,98
+5,"Streets and roads
+Paved with curbs and storm sewers (excl. right-of-way) ",,98,98,98,98
+6,"Streets and roads
+Gravel (incl. right-of-way) ",,76,85,89,91
+7,"Streets and roads
+Dirt (incl. right-of-way) ",,72,82,87,89
+8,"Streets and roads
+Paved with open ditches (incl. right-of-way)",,83,89,92,93
+9,Commercial and business areas ,85,89,92,94,95
+10,Industrial districts ,72,81,88,91,93
+11,"Row houses, town houses, and residential with
+lots sizes 0.05 ha or less (0.12 acres or less)",65,77,85,90,92
+12,"Residential: average lot size
+0.1 ha (0.25 acres)",38,61,75,83,87
+13,"Residential: average lot size
+0.135 ha (0.33 acres)",30,57,72,81,86
+14,"Residential: average lot size
+0.2 ha (0.5 acres) ",25,54,70,80,85
+15,"Residential: average lot size
+0.4 ha (1.0 acres)",20,51,68,79,84
+16,"Residential: average lot size
+0.8 ha (2.0 acres) ",12,46,65,77,82
+17,"Row crops
+Poor",,72,81,88,91
+18,"Row crops
+Good",,67,78,85,89
+19,"Small grain
+Poor",,65,76,84,88
+20,"Small grain
+Good",,63,75,83,87
+21,"Pasture or range
+Poor",,68,79,86,89
+22,"Pasture or range
+Fair",,49,69,79,84
+23,"Pasture or range
+Good",,39,61,74,80
+24,"Meadow - continuous grass, protected from grazing and generally
+mowed for hay ",,30,58,71,78
+25,"Woods
+Poor",,45,66,77,83
+26,"Woods
+Fair",,36,60,73,79
+27,"Woods
+Good",,30,55,70,77
